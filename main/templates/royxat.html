@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ sarlavha }}</title> </head>
+<body>
+    <h1>{{ sarlavha }}</h1>
+    <p>Jami maqolalar soni: {{ jami }}</p> <ul>
+        {% for m in maqolalar %} <li>
+                <a href="{% url 'detail' m.pk %}">{{ m.sarlavha }}</a> 
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
